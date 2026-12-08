@@ -136,4 +136,4 @@ footer strong { letter-spacing: .14em; }
 .type-28 {background-position:center bottom;}
 
 /* Keep the banner text clear of the claim button. */
-.exclusive-365-card .reward-cta { position: relative; left: auto; bottom: auto; margin: 12px auto; animation: none; transform: none; }
+.banner-reward-card .reward-cta { position: relative; left: auto; bottom: auto; margin: 12px auto; animation: none; transform: none; }
